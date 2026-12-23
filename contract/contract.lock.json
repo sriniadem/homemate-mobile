@@ -1,0 +1,6 @@
+{
+    "specVersion":  "1.9.0",
+    "sha256":  "fb51db5ae0ca742b6863ae3d0540c9a65a03cd02bfe71053ab30dcdee9563238",
+    "source":  "git:../homemate-backend#main",
+    "sourceCommit":  "b8edd7f4de6a697c88f5b10bb56158aa51ad4028"
+}
